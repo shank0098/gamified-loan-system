@@ -1,0 +1,79 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# Temporary files
+tmp/
+temp/
+
+# Uploads (keep structure but exclude actual files)
+uploads/documents/*.png
+uploads/documents/*.jpg
+uploads/documents/*.jpeg
+uploads/documents/*.pdf
+temp_uploads/
+
+# Database dumps
+*.sql
+*.sqlite
+*.db
+
+# Cache
+cache/
+
+# Session files (if stored on disk)
+sessions/
+
+# Build directories
+dist/
+build/
+
+# Backup files
+*.bak
+*.backup
